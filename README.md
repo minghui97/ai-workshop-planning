@@ -1,6 +1,10 @@
 # Planning two AI coding workshops
 
-How much seating should be flexible? [Read the article](Article.md) or inspect [the executed notebook](Analysis.ipynb). The study models current use as a proxy for room demand among professional developers. There is no attendance outcome. The two remote examples suggest 64 or 74 current users per 100. On 11,714 held-out answers the context model reduces probability error from 0.23242 to 0.22292 but correctly identifies only 733 of 4,304 non-users. Let participants choose.
+How much seating should be flexible?
+
+[Read on Medium](https://medium.com/@minghuihuang97/how-many-seats-should-you-save-for-someones-first-ai-coding-session-d62130cf39de) · [Offline article](Article.md) · [Executed notebook](Analysis.ipynb)
+
+The study models current use as a proxy for room demand among professional developers. There is no attendance outcome. The two remote examples suggest 64 or 74 current users per 100. On 11,714 held-out answers the context model reduces probability error from 0.23242 to 0.22292 but correctly identifies only 733 of 4,304 non-users. Let participants choose.
 
 ## Replay
 
