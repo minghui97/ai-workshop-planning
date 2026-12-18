@@ -1,0 +1,20 @@
+field,level,support,rate
+RemoteWork,"Hybrid (some remote, some in-person)",13934,0.6317154868622202
+RemoteWork,Remote,13289,0.6539412023866903
+RemoteWork,In-person,5858,0.5958405286777553
+SOVisitFreq,A few times per week,10993,0.6322168742237926
+SOVisitFreq,Daily or almost daily,8918,0.6215465943478513
+SOVisitFreq,A few times per month or weekly,7642,0.6358717447256328
+SOVisitFreq,Multiple times per day,4691,0.6260437365505032
+SOVisitFreq,Less than once per month or monthly,1614,0.6449011474934303
+years,6–10,8583,0.6297955093293917
+years,11–20,7907,0.5714740805602747
+years,3–5,7069,0.6937046390066668
+years,0–2,5579,0.7353001538172754
+years,21+,4510,0.5066148261853995
+course,Selected,17201,0.6782285257900975
+course,Absent,16747,0.571819409711413
+books,Selected,17556,0.6076639685746285
+books,Absent,16392,0.6449989486755892
+peer,Absent,25058,0.6217170273401202
+peer,Selected,8890,0.6364378926365645

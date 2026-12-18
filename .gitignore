@@ -1,0 +1,6 @@
+split.csv
+predictions.csv
+workshop.joblib
+results.csv
+.ipynb_checkpoints/
+.venv/
